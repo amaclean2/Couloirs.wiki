@@ -37,7 +37,7 @@ JSON.stringify({
 
 |Key|Type|Description|
 |--|--|--|
-|`type`|[MessageType.verifyUser](#message-types)| |
+|`type`|[MessageType.verifyUser](https://github.com/amaclean2/Couloirs/wiki/Conversation-Objects#message-types)| |
 |`token`|String|The jwt user token returned when logging in|
 |`deviceToken`|String?|The token used to send notifications to devices|
 
@@ -58,7 +58,7 @@ JSON.stringify({
 
 |Key|Type|Description|
 |--|--|--|
-|`type`|[MessageType.getAllConversations](#message-types)| |
+|`type`|[MessageType.getAllConversations](https://github.com/amaclean2/Couloirs/wiki/Conversation-Objects#message-types)| |
 |`token`|String|The jwt user token returned when logging in|
 
 ## Get Specific Conversation
@@ -76,7 +76,7 @@ JSON.stringify({
 
 |Key|Type|Description|
 |--|--|--|
-|`type`|[MessageType.getConversation](#message-types)| |
+|`type`|[MessageType.getConversation](https://github.com/amaclean2/Couloirs/wiki/Conversation-Objects#message-types)| |
 |`conversationId`|Int|The id for the conversation to select|
 |`token`|String|The jwt user token returned when logging in|
 
@@ -95,7 +95,7 @@ JSON.stringify({
 
 |Key|Type|Description|
 |--|--|--|
-|`type`|[MessageType.createNewConversation](#message-types)| |
+|`type`|[MessageType.createNewConversation](https://github.com/amaclean2/Couloirs/wiki/Conversation-Objects#message-types)| |
 |`userIds`|Int[]|A list of the users to be added to the conversation|
 |`token`|String|The jwt user token returned when logging in|
 
@@ -116,7 +116,7 @@ JSON.stringify({
 
 |Key|Type|Description|
 |--|--|--|
-|`type`|[MessageType.sendMessage](#message-types)| |
+|`type`|[MessageType.sendMessage](https://github.com/amaclean2/Couloirs/wiki/Conversation-Objects#message-types)| |
 |`messageBody`|String|The content of the message excluding any attachments|
 |`conversationId`|Int|The id of the conversation to attach the message to|
 |`senderName`|String|The sender of the message|
